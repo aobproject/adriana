@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adriana Osorio Tratamientos Capilares | Pradera, Valle del Cauca</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://res.cloudinary.com/dnoq1zjhn/image/upload/v1765424279/Logo_z5jpio.png">
+    <style>
+        /* Variables de colores */
+        :root {
+            --rosa-pastel: #f8d7e3;
+            --gris: #f5f5f5;
+            --gris-oscuro: #888;
+            --negro: #333;
+            --blanco: #ffffff;
+            --amarillo: #ffd166;
+            --rosa-oscuro: #e8a4b4;
+            --sombra: rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Reset y estilos generales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--negro);
+            background-color: var(--blanco);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--negro);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            text-align: center;
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 2rem;
+        }
+        
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--rosa-oscuro);
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+        }
+        
+        section {
+            padding: 4rem 2rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--rosa-oscuro);
+            color: var(--blanco);
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+        
+        .btn:hover {
+            background-color: var(--rosa-pastel);
+            color: var(--negro);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px var(--sombra);
+        }
+        
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+        }
+        
+        .btn-whatsapp:hover {
+            background-color: #128C7E;
+            color: white;
+        }
+        
+        .btn-urgente {
+            background-color: var(--amarillo);
+            color: var(--negro);
+            font-weight: 700;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 209, 102, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(255, 209, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 209, 102, 0); }
+        }
+        
+        .section-bg {
+            background-color: var(--gris);
+        }
+        
+        /* Header */
+        header {
+            background-color: var(--blanco);
+            box-shadow: 0 2px 15px var(--sombra);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo img {
+            height: 70px;
+            width: auto;
+        }
+        
+        .logo h1 {
+            font-size: 1.5rem;
+            margin-bottom: 0;
+            color: var(--negro);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--negro);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: var(--rosa-oscuro);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--negro);
+            cursor: pointer;
+        }
+        
+        /* Hero section - IMAGEN DE FONDO ACTUALIZADA */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), 
+                        url('https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 6rem 2rem;
+            text-align: center;
+            color: var(--blanco);
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            color: var(--blanco);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            color: var(--blanco);
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        /* Carrusel */
+        .carousel-container {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px var(--sombra);
+        }
+        
+        .carousel {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+        
+        .carousel-slide {
+            min-width: 100%;
+            position: relative;
+        }
+        
+        .carousel-slide img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .carousel-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            color: var(--blanco);
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.8);
+            color: var(--negro);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            z-index: 10;
+        }
+        
+        .carousel-btn:hover {
+            background: var(--blanco);
+        }
+        
+        .carousel-btn.prev {
+            left: 20px;
+        }
+        
+        .carousel-btn.next {
+            right: 20px;
+        }
+        
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            gap: 10px;
+        }
+        
+        .carousel-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: var(--gris-oscuro);
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .carousel-dot.active {
+            background-color: var(--rosa-oscuro);
+        }
+        
+        /* Agenda */
+        .booking-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .booking-form {
+            background-color: var(--blanco);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px var(--sombra);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        
+        .char-count {
+            font-size: 0.8rem;
+            color: var(--gris-oscuro);
+            text-align: right;
+            margin-top: 5px;
+        }
+        
+        .calendar-container {
+            margin-bottom: 1.5rem;
+        }
+        
+        .calendar-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .calendar-header button {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: var(--negro);
+        }
+        
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 5px;
+        }
+        
+        .calendar-day {
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .calendar-day:hover {
+            background-color: var(--rosa-pastel);
+        }
+        
+        .calendar-day.selected {
+            background-color: var(--rosa-oscuro);
+            color: var(--blanco);
+        }
+        
+        .calendar-day.disabled {
+            color: #ccc;
+            cursor: not-allowed;
+        }
+        
+        .calendar-day-name {
+            font-weight: 600;
+            padding: 10px;
+            text-align: center;
+            background-color: var(--gris);
+            border-radius: 5px;
+        }
+        
+        .time-slots {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-top: 1.5rem;
+        }
+        
+        .time-slot {
+            padding: 10px;
+            text-align: center;
+            background-color: var(--gris);
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .time-slot:hover {
+            background-color: var(--rosa-pastel);
+        }
+        
+        .time-slot.selected {
+            background-color: var(--rosa-oscuro);
+            color: var(--blanco);
+        }
+        
+        .time-slot.booked {
+            background-color: #ffcccc;
+            color: #666;
+            cursor: not-allowed;
+            text-decoration: line-through;
+        }
+        
+        .confirmation-message {
+            display: none;
+            background-color: var(--rosa-pastel);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        
+        .confirmation-message i {
+            font-size: 3rem;
+            color: var(--rosa-oscuro);
+            margin-bottom: 1rem;
+        }
+        
+        /* Sección de resultados */
+        .results-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .video-container {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px var(--sombra);
+        }
+        
+        .video-container video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Natu Tips */
+        .tips-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .tip-card {
+            background-color: var(--blanco);
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px var(--sombra);
+            transition: transform 0.3s;
+        }
+        
+        .tip-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .tip-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .tip-ingredients {
+            background-color: var(--rosa-pastel);
+            padding: 1rem;
+            border-radius: 5px;
+            margin: 1rem 0;
+        }
+        
+        /* Ciclos lunares */
+        .moon-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .moon-card {
+            background-color: var(--blanco);
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px var(--sombra);
+            text-align: center;
+        }
+        
+        .moon-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--gris-oscuro);
+        }
+        
+        /* Información de contacto */
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .contact-info {
+            background-color: var(--blanco);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px var(--sombra);
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 1.5rem;
+        }
+        
+        .contact-item i {
+            font-size: 1.5rem;
+            color: var(--rosa-oscuro);
+            width: 30px;
+        }
+        
+        .services-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+        
+        .services-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid var(--gris);
+        }
+        
+        /* Botón de asesoría de urgencia */
+        .urgent-help {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+        }
+        
+        .urgent-help .btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 25px;
+            font-size: 1.1rem;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--negro);
+            color: var(--blanco);
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .footer-logo {
+            height: 60px;
+            margin-bottom: 1.5rem;
+        }
+        
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .social-icons a {
+            color: var(--blanco);
+            font-size: 1.5rem;
+            transition: color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: var(--rosa-pastel);
+        }
+        
+        .copyright {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid #444;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .booking-container,
+            .results-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 1rem;
+            }
+            
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background-color: var(--blanco);
+                flex-direction: column;
+                padding: 1rem;
+                box-shadow: 0 10px 20px var(--sombra);
+                z-index: 100;
+            }
+            
+            nav ul.active {
+                display: flex;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .carousel-slide img {
+                height: 400px;
+            }
+            
+            .time-slots {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .urgent-help {
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .urgent-help .btn {
+                padding: 12px 20px;
+                font-size: 1rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            section {
+                padding: 3rem 1rem;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .carousel-slide img {
+                height: 300px;
+            }
+            
+            .time-slots {
+                grid-template-columns: 1fr;
+            }
+            
+            .urgent-help .btn span {
+                display: none;
+            }
+            
+            .urgent-help .btn i {
+                margin: 0;
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header con navegación -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="https://res.cloudinary.com/dnoq1zjhn/image/upload/v1765424279/Logo_z5jpio.png" alt="Logo Adriana Osorio Tratamientos Capilares">
+                <h1>Adriana Osorio Tratamientos Capilares</h1>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="mainNav">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#agenda">Agenda tu cita</a></li>
+                    <li><a href="#natu-tips">Natu Tips</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero section con nueva imagen de fondo apropiada -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>Belleza y salud para tu cabello</h1>
+            <p>Somos especialistas en tratamientos capilares en Pradera, Valle del Cauca. Ofrecemos servicios en nuestro local y a domicilio para que te sientas hermosa y segura en todo momento.</p>
+            <div class="hero-btns">
+                <a href="#agenda" class="btn">Agendar cita</a>
+                <a href="#servicios" class="btn">Ver servicios</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrusel de servicios - URLs ACTUALIZADAS -->
+    <section id="servicios">
+        <div class="container">
+            <h2>Nuestros Servicios Principales</h2>
+            <div class="carousel-container">
+                <div class="carousel" id="carousel">
+                    <div class="carousel-slide">
+                        <!-- URL ACTUALIZADA para Alisador Progresivo -->
+                        <img src="https://res.cloudinary.com/dnoq1zjhn/image/upload/v1765424321/Alisador_Progresivo_vs4h2o.jpg" alt="Alisador Progresivo">
+                        <div class="carousel-caption">
+                            <h3>Alisador Progresivo</h3>
+                            <p>Alisado gradual que respeta la estructura de tu cabello, ideal para resultados duraderos.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <!-- URL ACTUALIZADA para Liso Saludable -->
+                        <img src="https://res.cloudinary.com/dnoq1zjhn/image/upload/v1765428940/Liso_Saludable_vltiu3.png" alt="Liso Saludable">
+                        <div class="carousel-caption">
+                            <h3>Liso Saludable</h3>
+                            <p>Tratamiento que alisa tu cabello sin dañarlo, manteniendo su salud y vitalidad.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <!-- URL ACTUALIZADA para Hidratación -->
+                        <img src="https://res.cloudinary.com/dnoq1zjhn/image/upload/v1765428940/Hidrataci%C3%B3n_jtzkvu.png" alt="Hidratación">
+                        <div class="carousel-caption">
+                            <h3>Hidratación Profunda</h3>
+                            <p>Recupera la hidratación natural de tu cabello, dejándolo suave y manejable.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <!-- Sistema de agenda -->
+    <section class="section-bg" id="agenda">
+        <div class="container">
+            <h2>Agenda tu cita</h2>
+            <div class="booking-container">
+                <div class="booking-form">
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" required placeholder="Ingresa tu nombre completo">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="city">Ciudad de contacto</label>
+                            <input type="text" id="city" required placeholder="Ej: Pradera, Cali, Palmira">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Número de celular</label>
+                            <input type="tel" id="phone" required placeholder="Ej: 311 431 1889">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Servicio de interés</label>
+                            <select id="service" required>
+                                <option value="">Selecciona un servicio</option>
+                                <option value="Liso Saludable">Liso Saludable</option>
+                                <option value="Alisador Progresivo">Alisador Progresivo</option>
+                                <option value="Hidratación">Hidratación</option>
+                                <option value="Corte de cabello">Corte de cabello</option>
+                                <option value="Tinte o decoloración">Tinte o decoloración</option>
+                                <option value="Maquillaje Profesional">Maquillaje Profesional</option>
+                                <option value="Consulta">Consulta</option>
+                            </select>
+                        </div>
+                        
+                        <div class="calendar-container">
+                            <h3>Selecciona una fecha</h3>
+                            <div class="calendar-header">
+                                <button type="button" id="prevMonth"><i class="fas fa-chevron-left"></i></button>
+                                <h4 id="currentMonth">Junio 2023</h4>
+                                <button type="button" id="nextMonth"><i class="fas fa-chevron-right"></i></button>
+                            </div>
+                            <div class="calendar-grid" id="calendarGrid"></div>
+                        </div>
+                        
+                        <div class="time-slots-container">
+                            <h3>Selecciona un horario</h3>
+                            <div class="time-slots" id="timeSlots"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="description">Descripción adicional (máximo 200 caracteres)</label>
+                            <textarea id="description" maxlength="200" placeholder="Describe cualquier necesidad especial o detalle adicional para tu cita"></textarea>
+                            <div class="char-count"><span id="charCount">0</span>/200 caracteres</div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-whatsapp" style="width: 100%; margin-top: 1rem;">
+                            <i class="fab fa-whatsapp"></i> Confirmar cita por WhatsApp
+                        </button>
+                    </form>
+                    
+                    <div class="confirmation-message" id="confirmationMessage">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>¡Cita agendada exitosamente!</h3>
+                        <p>Acabas de agendar un espacio para empoderarte y sentirte más segura. En breve nos comunicaremos contigo para confirmar la cita. Muchas gracias.</p>
+                        <button class="btn" id="newAppointmentBtn">Agendar nueva cita</button>
+                    </div>
+                </div>
+                
+                <div class="booking-info">
+                    <h3>Información importante</h3>
+                    <ul class="services-list">
+                        <li><strong>Servicios a domicilio:</strong> Disponible en Pradera y municipios cercanos</li>
+                        <li><strong>Horarios de atención:</strong> Lunes a Sábado de 9:00 AM a 6:00 PM</li>
+                        <li><strong>Tiempo de anticipación:</strong> Recomendamos agendar con al menos 24h de anticipación</li>
+                        <li><strong>Política de cancelación:</strong> Cancelar con al menos 6h de anticipación</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 2rem;">Todos nuestros servicios</h3>
+                    <ul class="services-list">
+                        <li>Liso Saludable</li>
+                        <li>Tratamiento Alisador Progresivo</li>
+                        <li>Hidratación Profunda</li>
+                        <li>Cortes de Cabello</li>
+                        <li>Tintes y decoloraciones</li>
+                        <li>Maquillaje Profesional</li>
+                        <li>Tratamientos para caída</li>
+                        <li>Peinados para ocasiones especiales</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de resultados -->
+    <section id="resultados">
+        <div class="container">
+            <h2>Resultados Reales</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">Mira los resultados de nuestros tratamientos en cabellos reales. La transformación es visible desde la primera sesión.</p>
+            
+            <div class="results-container">
+                <div class="video-container">
+                    <video controls>
+                        <source src="https://res.cloudinary.com/dnoq1zjhn/video/upload/v1765424701/WhatsApp_Video_2025-12-10_at_18.56.33_dbz5kq.mp4" type="video/mp4">
+                        Tu navegador no soporta videos HTML5.
+                    </video>
+                </div>
+                
+                <div class="video-container">
+                    <video controls>
+                        <source src="https://res.cloudinary.com/dnoq1zjhn/video/upload/v1765424700/WhatsApp_Video_2025-12-10_at_18.56.19_tzid9c.mp4" type="video/mp4">
+                        Tu navegador no soporta videos HTML5.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Natu Tips -->
+    <section class="section-bg" id="natu-tips">
+        <div class="container">
+            <h2>Natu Tips: Remedios Naturales</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">Recetas naturales para el cuidado de tu cabello, con ingredientes que puedes encontrar en casa.</p>
+            
+            <div class="tips-container">
+                <div class="tip-card">
+                    <div class="tip-icon">🌿🧅</div>
+                    <h3>Caída del cabello</h3>
+                    <div class="tip-ingredients">
+                        <strong>Ingredientes:</strong> ½ taza infusión de romero concentrada + 2 cdas jugo de cebolla.
+                    </div>
+                    <p><strong>Modo de uso:</strong> Mezcla y aplica en el cuero cabelludo 20–30 min. Enjuaga bien. Úsalo 3 veces/semana para estimular crecimiento y fortalecer raíces.</p>
+                </div>
+                
+                <div class="tip-card">
+                    <div class="tip-icon">🍌</div>
+                    <h3>Hidratación</h3>
+                    <div class="tip-ingredients">
+                        <strong>Ingredientes:</strong> ½ banano maduro triturado + 1 cda avena remojada + 1 cda agua.
+                    </div>
+                    <p><strong>Modo de uso:</strong> Aplica en medios y puntas 30 min. Enjuaga bien. Excelente para suavizar y retener humedad natural.</p>
+                </div>
+                
+                <div class="tip-card">
+                    <div class="tip-icon">🌼</div>
+                    <h3>Protección del color</h3>
+                    <div class="tip-ingredients">
+                        <strong>Ingredientes:</strong> ½ taza infusión de manzanilla muy concentrada.
+                    </div>
+                    <p><strong>Modo de uso:</strong> Rocía sobre el cabello después del lavado. 20–30 min. Enjuaga bien. Aporta luminosidad y realza reflejos dorados.</p>
+                </div>
+                
+                <div class="tip-card">
+                    <div class="tip-icon">🌼🥒</div>
+                    <h3>Comezón / irritación</h3>
+                    <div class="tip-ingredients">
+                        <strong>Ingredientes:</strong> ½ taza infusión fría de manzanilla + 2 cdas pepino licuado.
+                    </div>
+                    <p><strong>Modo de uso:</strong> Aplica sobre el cuero cabelludo, deja 15 min y retira. Aporta alivio inmediato.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección ciclos lunares -->
+    <section id="lunar-cycles">
+        <div class="container">
+            <h2>Ciclos Lunares y Cortes de Cabello</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">La luna influye en el crecimiento y salud de tu cabello. Conoce el mejor momento para cortarlo según tus objetivos.</p>
+            
+            <div class="moon-container">
+                <div class="moon-card">
+                    <div class="moon-icon">🌒</div>
+                    <h3>Luna Creciente</h3>
+                    <p><strong>Para que el cabello crezca más rápido</strong></p>
+                    <p>Si buscas acelerar el crecimiento, cortar en Luna Creciente es el momento ideal. Su energía expansiva favorece un crecimiento más activo, fuerte y visible.</p>
+                </div>
+                
+                <div class="moon-card">
+                    <div class="moon-icon">🌕</div>
+                    <h3>Luna Llena</h3>
+                    <p><strong>Para más volumen, fuerza y grosor</strong></p>
+                    <p>Perfecta cuando deseas que tu cabello crezca abundante, con mayor cuerpo y vitalidad. Se recomienda para cabellos finos, débiles o con tendencia a quebrarse.</p>
+                </div>
+                
+                <div class="moon-card">
+                    <div class="moon-icon">🌗</div>
+                    <h3>Luna Menguante</h3>
+                    <p><strong>Para mantener el largo y controlar puntas</strong></p>
+                    <p>Ideal si quieres que el cabello crezca más lento, conserve la forma del corte por más tiempo y se mantenga saludable. Excelente para estilos que requieren estructura.</p>
+                </div>
+                
+                <div class="moon-card">
+                    <div class="moon-icon">🌑</div>
+                    <h3>Luna Nueva</h3>
+                    <p><strong>No recomendada para cortes energéticos</strong></p>
+                    <p>Tradicionalmente se considera un momento de renovación interna, no de cortar. Se recomienda evitar cortes de cabello durante esta fase lunar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Información de contacto y servicios -->
+    <section class="section-bg" id="contacto">
+        <div class="container">
+            <h2>Contacto y Servicios</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Información de contacto</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Dirección:</strong>
+                            <p>Pradera, Valle del Cauca, Colombia</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <strong>WhatsApp:</strong>
+                            <p>311 431 1889</p>
+                            <a href="https://wa.me/573114311889?text=Hola%20quisiera%20información%20sobre%20sus%20servicios" class="btn btn-whatsapp" style="padding: 8px 15px; margin-top: 5px; font-size: 0.9rem;">Escribir por WhatsApp</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-home"></i>
+                        <div>
+                            <strong>Servicios a domicilio:</strong>
+                            <p>Disponible en Pradera y municipios cercanos del Valle del Cauca</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-credit-card"></i>
+                        <div>
+                            <strong>Opciones de pago:</strong>
+                            <p>Efectivo y transferencia Nequi</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-info">
+                    <h3>Horarios de atención</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <p><strong>Lunes a Viernes:</strong> 9:00 AM - 6:00 PM</p>
+                            <p><strong>Sábados:</strong> 9:00 AM - 4:00 PM</p>
+                            <p><strong>Domingos:</strong> Cerrado</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 2rem;">Todos nuestros servicios</h3>
+                    <ul class="services-list">
+                        <li><i class="fas fa-check" style="color: var(--rosa-oscuro);"></i> Liso Saludable</li>
+                        <li><i class="fas fa-check" style="color: var(--rosa-oscuro);"></i> Tratamiento Alisador Progresivo</li>
+                        <li><i class="fas fa-check" style="color: var(--rosa-oscuro);"></i> Hidratación Profunda</li>
+                        <li><i class="fas fa-check" style="color: var(--rosa-oscuro);"></i> Cortes de Cabello</li>
+                        <li><i class="fas fa-check" style="color: var(--rosa-oscuro);"></i> Tintes y decoloraciones</li>
+                        <li><i class="fas fa-check" style="color: var(--rosa-oscuro);"></i> Maquillaje Profesional</li>
+                        <li><i class="fas fa-check" style="color: var(--rosa-oscuro);"></i> Tratamientos para caída</li>
+                        <li><i class="fas fa-check" style="color: var(--rosa-oscuro);"></i> Peinados para ocasiones especiales</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Botón de asesoría de urgencia -->
+    <div class="urgent-help">
+        <a href="https://wa.me/573114311889?text=Hola%20necesito%20una%20videoconsulta%20de%20urgencia%20capilar" class="btn btn-urgente">
+            <i class="fas fa-video"></i>
+            <span>Asesoría de urgencia</span>
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <img src="https://res.cloudinary.com/dnoq1zjhn/image/upload/v1765424279/Logo_z5jpio.png" alt="Logo" class="footer-logo">
+            <p>Adriana Osorio Tratamientos Capilares</p>
+            <p>Servicios en local y a domicilio | WhatsApp: 311 431 1889</p>
+            
+            <div class="social-icons">
+                <a href="https://wa.me/573114311889"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Adriana Osorio Tratamientos Capilares. Todos los derechos reservados.</p>
+                <p>Pradera, Valle del Cauca, Colombia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navegación móvil
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            document.getElementById('mainNav').classList.toggle('active');
+        });
+
+        // Carrusel de servicios
+        const carousel = document.getElementById('carousel');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const carouselDots = document.getElementById('carouselDots');
+        let currentSlide = 0;
+        const totalSlides = 3;
+
+        // Crear dots para el carrusel
+        for (let i = 0; i < totalSlides; i++) {
+            const dot = document.createElement('button');
+            dot.classList.add('carousel-dot');
+            if (i === 0) dot.classList.add('active');
+            dot.addEventListener('click', () => goToSlide(i));
+            carouselDots.appendChild(dot);
+        }
+
+        function updateCarousel() {
+            carousel.style.transform = `translateX(-${currentSlide * 100}%)`;
+            
+            // Actualizar dots
+            document.querySelectorAll('.carousel-dot').forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentSlide);
+            });
+        }
+
+        function goToSlide(slideIndex) {
+            currentSlide = slideIndex;
+            updateCarousel();
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateCarousel();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateCarousel();
+        }
+
+        prevBtn.addEventListener('click', prevSlide);
+        nextBtn.addEventListener('click', nextSlide);
+
+        // Auto-avance del carrusel
+        setInterval(nextSlide, 5000);
+
+        // Sistema de agenda
+        const calendarGrid = document.getElementById('calendarGrid');
+        const currentMonthEl = document.getElementById('currentMonth');
+        const prevMonthBtn = document.getElementById('prevMonth');
+        const nextMonthBtn = document.getElementById('nextMonth');
+        const timeSlots = document.getElementById('timeSlots');
+        const bookingForm = document.getElementById('bookingForm');
+        const confirmationMessage = document.getElementById('confirmationMessage');
+        const newAppointmentBtn = document.getElementById('newAppointmentBtn');
+        const description = document.getElementById('description');
+        const charCount = document.getElementById('charCount');
+
+        let currentDate = new Date();
+        let selectedDate = null;
+        let selectedTime = null;
+
+        // Horarios disponibles
+        const availableTimes = [
+            '9:00 AM', '10:00 AM', '11:00 AM', 
+            '12:00 PM', '1:00 PM', '2:00 PM', 
+            '3:00 PM', '4:00 PM', '5:00 PM'
+        ];
+
+        // Horarios ya reservados (simulación)
+        const bookedSlots = [
+            '2023-06-15 10:00 AM',
+            '2023-06-15 2:00 PM',
+            '2023-06-16 11:00 AM',
+            '2023-06-18 3:00 PM'
+        ];
+
+        // Nombres de meses
+        const monthNames = [
+            'Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio',
+            'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'
+        ];
+
+        // Nombres de días
+        const dayNames = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
+
+        // Renderizar calendario
+        function renderCalendar() {
+            calendarGrid.innerHTML = '';
+            
+            // Añadir nombres de días
+            dayNames.forEach(day => {
+                const dayNameEl = document.createElement('div');
+                dayNameEl.classList.add('calendar-day-name');
+                dayNameEl.textContent = day;
+                calendarGrid.appendChild(dayNameEl);
+            });
+            
+            const year = currentDate.getFullYear();
+            const month = currentDate.getMonth();
+            
+            // Actualizar el mes mostrado
+            currentMonthEl.textContent = `${monthNames[month]} ${year}`;
+            
+            // Primer día del mes
+            const firstDay = new Date(year, month, 1);
+            // Último día del mes
+            const lastDay = new Date(year, month + 1, 0);
+            // Día de la semana del primer día (0 = Domingo)
+            const firstDayIndex = firstDay.getDay();
+            // Total de días en el mes
+            const daysInMonth = lastDay.getDate();
+            
+            // Días del mes anterior
+            for (let i = 0; i < firstDayIndex; i++) {
+                const prevDay = new Date(year, month, -i);
+                const dayEl = document.createElement('div');
+                dayEl.classList.add('calendar-day', 'disabled');
+                dayEl.textContent = prevDay.getDate();
+                calendarGrid.appendChild(dayEl);
+            }
+            
+            // Días del mes actual
+            for (let day = 1; day <= daysInMonth; day++) {
+                const dayEl = document.createElement('div');
+                dayEl.classList.add('calendar-day');
+                dayEl.textContent = day;
+                
+                const dateStr = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+                dayEl.dataset.date = dateStr;
+                
+                // Marcar si es la fecha seleccionada
+                if (selectedDate === dateStr) {
+                    dayEl.classList.add('selected');
+                }
+                
+                // Deshabilitar días pasados
+                const today = new Date();
+                today.setHours(0, 0, 0, 0);
+                const currentDay = new Date(year, month, day);
+                
+                if (currentDay < today) {
+                    dayEl.classList.add('disabled');
+                } else {
+                    dayEl.addEventListener('click', () => selectDate(dateStr));
+                }
+                
+                calendarGrid.appendChild(dayEl);
+            }
+        }
+
+        // Seleccionar fecha
+        function selectDate(dateStr) {
+            selectedDate = dateStr;
+            renderCalendar();
+            renderTimeSlots();
+        }
+
+        // Renderizar horarios
+        function renderTimeSlots() {
+            timeSlots.innerHTML = '';
+            
+            if (!selectedDate) {
+                const message = document.createElement('div');
+                message.textContent = 'Selecciona una fecha primero';
+                message.style.gridColumn = '1 / -1';
+                message.style.textAlign = 'center';
+                message.style.padding = '20px';
+                timeSlots.appendChild(message);
+                return;
+            }
+            
+            availableTimes.forEach(time => {
+                const timeSlot = document.createElement('div');
+                timeSlot.classList.add('time-slot');
+                timeSlot.textContent = time;
+                
+                const slotKey = `${selectedDate} ${time}`;
+                
+                // Verificar si el horario está reservado
+                if (bookedSlots.includes(slotKey)) {
+                    timeSlot.classList.add('booked');
+                } else {
+                    timeSlot.addEventListener('click', () => selectTime(time));
+                    
+                    if (selectedTime === time) {
+                        timeSlot.classList.add('selected');
+                    }
+                }
+                
+                timeSlots.appendChild(timeSlot);
+            });
+        }
+
+        // Seleccionar horario
+        function selectTime(time) {
+            selectedTime = time;
+            renderTimeSlots();
+        }
+
+        // Cambiar mes
+        prevMonthBtn.addEventListener('click', () => {
+            currentDate.setMonth(currentDate.getMonth() - 1);
+            renderCalendar();
+        });
+
+        nextMonthBtn.addEventListener('click', () => {
+            currentDate.setMonth(currentDate.getMonth() + 1);
+            renderCalendar();
+        });
+
+        // Contador de caracteres
+        description.addEventListener('input', function() {
+            charCount.textContent = this.value.length;
+        });
+
+        // Enviar formulario de reserva
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validaciones
+            if (!selectedDate || !selectedTime) {
+                alert('Por favor selecciona una fecha y un horario para tu cita.');
+                return;
+            }
+            
+            const name = document.getElementById('name').value;
+            const city = document.getElementById('city').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const desc = description.value;
+            
+            // Crear mensaje para WhatsApp
+            const whatsappMessage = `*Nueva Cita - Adriana Osorio Tratamientos Capilares*%0A%0A` +
+                                   `*Nombre:* ${name}%0A` +
+                                   `*Ciudad:* ${city}%0A` +
+                                   `*Celular:* ${phone}%0A` +
+                                   `*Servicio:* ${service}%0A` +
+                                   `*Fecha:* ${selectedDate}%0A` +
+                                   `*Hora:* ${selectedTime}%0A` +
+                                   `*Descripción:* ${desc}%0A%0A` +
+                                   `*Por favor confirma esta cita.*`;
+            
+            // Redirigir a WhatsApp
+            window.open(`https://wa.me/573114311889?text=${whatsappMessage}`, '_blank');
+            
+            // Mostrar mensaje de confirmación
+            bookingForm.style.display = 'none';
+            confirmationMessage.style.display = 'block';
+            
+            // Agregar a horarios reservados (simulación)
+            bookedSlots.push(`${selectedDate} ${selectedTime}`);
+        });
+
+        // Nueva cita
+        newAppointmentBtn.addEventListener('click', function() {
+            bookingForm.style.display = 'block';
+            confirmationMessage.style.display = 'none';
+            
+            // Resetear formulario
+            bookingForm.reset();
+            selectedDate = null;
+            selectedTime = null;
+            charCount.textContent = '0';
+            renderCalendar();
+            renderTimeSlots();
+        });
+
+        // Inicializar calendario y horarios
+        renderCalendar();
+        renderTimeSlots();
+
+        // Smooth scroll para enlaces de navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Cerrar menú móvil si está abierto
+                document.getElementById('mainNav').classList.remove('active');
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
